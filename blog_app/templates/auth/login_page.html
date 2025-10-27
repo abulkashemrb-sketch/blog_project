@@ -1,0 +1,28 @@
+{% extends 'master/base.html' %}
+
+
+{% block content %}
+
+
+
+<h2>Login</h2>
+
+<form action="" method="POST" enctype="multipart/form-data">
+
+    {% csrf_token %}
+
+  <label for="username">username</label>
+  <input type="text" id="username" name="username" placeholder="Your username..">
+
+  
+  <label for="password">Password</label>
+  <input type="password" id="password" name="password" placeholder="Your password..">
+
+
+
+  <input type="submit" value="Login">
+</form>
+
+
+
+{% endblock content %}

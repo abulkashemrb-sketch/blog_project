@@ -1,0 +1,34 @@
+{% extends 'master/base.html' %}
+
+{% block content %}
+  <h1>Post List</h1>
+
+  <table>
+    <tr>
+      <th>S.L</th>
+      <th>Title</th>
+      <th>Category</th>
+      <th>Image</th>
+      <th>User Type</th>
+      <th>Published_Date</th>
+      <th>Updated_at</th>
+      <th>Created_by</th>
+      <th>Action</th>
+    </tr>
+
+    {% for p in post_data %}
+      <tr>
+        <td>{{ p.title }}</td>
+        <td>{{ p.category }}</td>
+
+        <td>{{ p.image }}</td>
+        <td>{{ p.user_type }}</td>
+        <td>{{ p.published_date }}</td>
+        <td>{{ p.updated_at }}</td>
+        <td>{{ p.created_by p.id}}</td>
+        <a href="">Edit</a>
+        <a href="">Delete</a>
+      </tr>
+    {% endfor %}
+  </table>
+{% endblock %}
